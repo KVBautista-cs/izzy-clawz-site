@@ -11,22 +11,27 @@ export default function NailHero() {
             <p className="text-[11px] uppercase tracking-[0.35em] text-[#8f6379]">
               Bartlett, Tennessee
             </p>
-            <p className="mt-1 font-serif text-2xl">Izzy Clawz</p>
+            <p className="mt-1 text-3xl text-[#c85f90] [font-family:var(--font-script)]">
+              Izzy’s Clawz
+            </p>
           </div>
 
-          <button className="rounded-full border border-white/50 bg-white/30 px-4 py-2 text-sm backdrop-blur-sm">
+          <a
+            href="https://izzysclawz.as.me/schedule/78845d2b"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-white/50 bg-white/30 px-4 py-2 text-sm backdrop-blur-sm transition hover:bg-white/50 active:scale-[0.97]"
+          >
             Book
-          </button>
+          </a>
         </header>
 
         <div className="mt-10 max-w-[12rem]">
-          <h1 className="font-serif text-5xl leading-[0.95] text-[#2d1b25]">
-            Cute sets. Luxe finish.
+          <h1 className="text-5xl leading-[0.95] text-[#2d1b25] [font-family:var(--font-playfair)]">
+            Where Nails Meet Luxury
           </h1>
 
-          <p className="mt-4 text-sm leading-6 text-[#5f4654]">
-            Custom nail sets with a feminine, elevated feel made to stand out.
-          </p>
+          
         </div>
 
         <div className="mt-auto flex items-center justify-between text-xs uppercase tracking-[0.28em] text-[#8f6379]">
