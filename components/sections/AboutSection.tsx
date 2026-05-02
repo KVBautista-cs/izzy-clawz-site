@@ -17,9 +17,14 @@ export default function AboutSection() {
           From simple sets to detailed custom designs, every service is tailored to fit your style.
         </p>
 
-        <button className="mt-7 rounded-full bg-[#2d1b25] px-6 py-3 text-sm text-white shadow-lg shadow-[#d7a8bc]/40">
+        <a
+          href="https://izzysclawz.as.me/schedule/78845d2b"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-7 inline-block rounded-full bg-[#2d1b25] px-6 py-3 text-sm text-white shadow-lg shadow-[#d7a8bc]/40 transition hover:-translate-y-1 active:scale-[0.97]"
+        >
           Book with Izzy
-        </button>
+        </a>
 
       </div>
     </section>
