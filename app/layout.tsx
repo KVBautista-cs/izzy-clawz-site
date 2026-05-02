@@ -26,20 +26,19 @@ const playfair = Playfair_Display({
 export const metadata = {
   title: "Izzy’s Clawz | Nail Artist in Bartlett, TN",
   description:
-    "Custom Gel-X, acrylic, freestyle and luxury nail sets in Bartlett, TN.",
+    "Custom Gel-X and acrylic nail sets in Bartlett, TN. Book with Izzy’s Clawz for luxury nail designs, freestyle sets, and photo recreations.",
   openGraph: {
     title: "Izzy’s Clawz",
-    description: "Luxury nail sets in Bartlett, TN",
-    url: "https://your-domain.com",
+    description: "Luxury nail sets in Bartlett, Tennessee.",
+    url: "https://www.izzysclawz.com",
     siteName: "Izzy’s Clawz",
     images: [
       {
         url: "/gallery/gallery1.jpg",
-        width: 800,
-        height: 600,
+        width: 1200,
+        height: 630,
       },
     ],
-    locale: "en_US",
     type: "website",
   },
 };
