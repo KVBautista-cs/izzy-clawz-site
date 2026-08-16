@@ -36,7 +36,7 @@ export default function SignatureLooksSection() {
   }>(null);
 
   return (
-    <section className="px-5 py-16">
+    <section id="signature" className="px-5 py-16">
       <div className="mx-auto max-w-md">
         <p className="text-[11px] uppercase tracking-[0.35em] text-[#9a7286]">
           Choose your vibe

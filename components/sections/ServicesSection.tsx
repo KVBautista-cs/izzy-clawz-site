@@ -30,6 +30,11 @@ const featuredServices = [
     link: "https://izzysclawz.as.me/schedule/78845d2b/category/Photo%2520recreation%2520set%25F0%259F%2592%2595%25F0%259F%2592%259C",
   },
   {
+  title: "Natural Nails",
+  text: "Gel manicures, natural nails, and soak offs.",
+  link: "https://izzysclawz.as.me/schedule/78845d2b/category/Gel%2520manicures%252Fnatural%2520nails%252Fsoak%2520offs",
+  },
+  {
     title: "Basic Full Sets",
     text: "Clean, crisp sets for an everyday luxe look.",
     link: "https://izzysclawz.as.me/schedule/78845d2b/category/Basic%2520Fullset%25F0%259F%25A5%25B5",
@@ -39,7 +44,7 @@ const featuredServices = [
 
 export default function ServicesSection() {
   return (
-    <section className="px-5 py-16">
+    <section id="services" className="px-5 py-16">
       <div className="mx-auto max-w-md rounded-[2rem] bg-white/76 p-6 backdrop-blur-md">
         <p className="text-[11px] uppercase tracking-[0.35em] text-[#9a7286]">
           Services

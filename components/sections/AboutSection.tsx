@@ -1,6 +1,6 @@
 export default function AboutSection() {
   return (
-    <section className="px-5 py-16">
+    <section id="about" className="px-5 py-16">
       <div className="mx-auto max-w-md rounded-[2rem] bg-white/72 p-6 backdrop-blur-md">
         
         <p className="text-[11px] uppercase tracking-[0.35em] text-[#9a7286]">

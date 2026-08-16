@@ -1,6 +1,6 @@
 export default function NailHero() {
   return (
-    <section className="relative h-screen overflow-hidden text-[#2b1d26]">
+    <section id="home"className="relative h-screen overflow-hidden text-[#2b1d26]">
       <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(247,233,239,0.42)_0%,rgba(247,233,239,0.10)_30%,rgba(247,233,239,0.18)_65%,rgba(247,233,239,0.45)_100%)]" />
 
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.30),transparent_40%)]" />
